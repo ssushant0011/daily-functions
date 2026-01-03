@@ -9,6 +9,6 @@
     "node": "~10.15.0"
   },
   "dependencies": {
-    "@sendgrid/client": "^7.4.0"
+    "@sendgrid/client": "^8.1.6"
   }
 }

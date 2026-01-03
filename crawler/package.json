@@ -9,13 +9,13 @@
     "node": "~10.15.0"
   },
   "dependencies": {
-    "@google-cloud/pubsub": "^2.7.0",
-    "got": "^9.6.0",
+    "@google-cloud/pubsub": "^5.2.0",
+    "got": "^11.8.5",
     "languagedetect": "^2.0.0",
-    "metascraper": "^3.12.1",
+    "metascraper": "^5.2.0",
     "metascraper-date": "^3.11.4",
-    "metascraper-title": "^3.12.1",
-    "metascraper-url": "^3.12.1",
+    "metascraper-title": "^5.49.15",
+    "metascraper-url": "^5.49.15",
     "read-time-estimate": "0.0.2"
   },
   "devDependencies": {
