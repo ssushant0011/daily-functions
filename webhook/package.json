@@ -9,9 +9,9 @@
     "node": "~10.15.0"
   },
   "devDependencies": {
-    "request": "^2.88.0"
+    "request": "^2.88.2"
   },
   "dependencies": {
-    "@google-cloud/pubsub": "^2.7.0"
+    "@google-cloud/pubsub": "^5.2.0"
   }
 }

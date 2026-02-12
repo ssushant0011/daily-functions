@@ -9,13 +9,13 @@
     "node": "~10.15.0"
   },
   "dependencies": {
-    "@google-cloud/pubsub": "^2.7.0",
-    "@google-cloud/vision": "^0.25.0",
-    "cloudinary": "^1.14.0",
+    "@google-cloud/pubsub": "^5.2.0",
+    "@google-cloud/vision": "^5.3.4",
+    "cloudinary": "^2.7.0",
     "p-retry": "^3.0.1",
     "p-timeout": "^3.1.0",
-    "request": "^2.88.0",
+    "request": "^2.88.2",
     "request-promise-native": "^1.0.7",
-    "sharp": "^0.20.8"
+    "sharp": "^0.32.6"
   }
 }
